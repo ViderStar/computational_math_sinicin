@@ -52,3 +52,6 @@ def solve_newton(f: Callable[[float], float], df: Callable[[float], float], x0: 
     return x, max_iter
 
 
+
+
+

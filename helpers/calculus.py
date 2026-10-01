@@ -54,3 +54,9 @@ def integral_auto(f: Callable[[float], float], a: float, b: float, eps: float, m
     return i1, m
 
 
+
+
+
+
+
+
