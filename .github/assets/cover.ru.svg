@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="360" viewBox="0 0 1300 360" role="img" aria-labelledby="heading description" xml:lang="ru">
+  <title id="heading">Вычислительная математика · БГУИР</title>
+  <desc id="description">Метод последовательной верхней релаксации для системы 5 на 5 с q = −2,57 и точностью 10⁻⁴. Столбчатая диаграмма числа итераций при ω от 0,2 до 2,0: 208, 102, 63, 42, 29, 18, 14, 23, 49, при 2,0 сходимости нет. Минимум — 14 итераций при ω = 1,4.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="0.5">
+      <stop stop-color="#150f26"/>
+      <stop offset="1" stop-color="#231a3b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="75%" cy="35%" r="52%">
+      <stop stop-color="#5b3a7a" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#231a3b" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#c3b3e6" opacity=".16"/>
+    </pattern>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#ffc857"/>
+    </marker>
+    <marker id="arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#6ec6ff"/>
+    </marker>
+  </defs>
+
+  <rect width="1300" height="360" rx="22" fill="url(#paper)"/>
+  <rect width="1300" height="360" rx="22" fill="url(#glow)"/>
+  <rect x="650" y="12" width="636" height="336" rx="16" fill="url(#grid)"/>
+  <g transform="translate(57 46)">
+    <rect x="0" y="16" width="12" height="9" rx="2" fill="#ffc857"/>
+    <rect x="16" y="8" width="12" height="17" rx="2" fill="#ff6b8b"/>
+    <rect x="32" y="0" width="12" height="25" rx="2" fill="#6ec6ff"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="121" y="67" font-size="21" font-weight="bold" letter-spacing="3" fill="#b9add6">БГУИР　/　МАГИСТРАТУРА　/　2026</text>
+    <g fill="#f7f3ff" font-weight="bold" letter-spacing="-2.5">
+      <text x="53" y="157" font-size="70.5">Вычислительная</text>
+      <text x="53" y="232" font-size="70.5">математика</text>
+    </g>
+    <text x="57" y="307" font-size="19.0" fill="#c4b8e0">Линейные системы · Аппроксимация · Интегралы · Корни · ОДУ</text>
+  </g>
+  <g fill="none" stroke="#c3b3e6" opacity=".35" stroke-dasharray="4 7" stroke-width="1.5">
+    <path d="M700 262H1256M700 177H1256M700 92H1256"/>
+  </g>
+  <g font-family="Menlo, Consolas, monospace" text-anchor="middle">
+    <rect x="716" y="92.0" width="38" height="170.0" rx="4" fill="#6ec6ff"/>
+    <text x="735.0" y="84.0" font-size="15" font-weight="bold" fill="#b9add6">208</text>
+    <text x="735.0" y="286" font-size="15" fill="#b9add6">0.2</text>
+    <rect x="770" y="178.6" width="38" height="83.4" rx="4" fill="#6ec6ff"/>
+    <text x="789.0" y="170.6" font-size="15" font-weight="bold" fill="#b9add6">102</text>
+    <text x="789.0" y="286" font-size="15" fill="#b9add6">0.4</text>
+    <rect x="824" y="210.5" width="38" height="51.5" rx="4" fill="#6ec6ff"/>
+    <text x="843.0" y="202.5" font-size="15" font-weight="bold" fill="#b9add6">63</text>
+    <text x="843.0" y="286" font-size="15" fill="#b9add6">0.6</text>
+    <rect x="878" y="227.7" width="38" height="34.3" rx="4" fill="#6ec6ff"/>
+    <text x="897.0" y="219.7" font-size="15" font-weight="bold" fill="#b9add6">42</text>
+    <text x="897.0" y="286" font-size="15" fill="#b9add6">0.8</text>
+    <rect x="932" y="238.3" width="38" height="23.7" rx="4" fill="#6ec6ff"/>
+    <text x="951.0" y="230.3" font-size="15" font-weight="bold" fill="#b9add6">29</text>
+    <text x="951.0" y="286" font-size="15" fill="#b9add6">1.0</text>
+    <rect x="986" y="247.3" width="38" height="14.7" rx="4" fill="#6ec6ff"/>
+    <text x="1005.0" y="239.3" font-size="15" font-weight="bold" fill="#b9add6">18</text>
+    <text x="1005.0" y="286" font-size="15" fill="#b9add6">1.2</text>
+    <rect x="1040" y="250.6" width="38" height="11.4" rx="4" fill="#ffc857"/>
+    <text x="1059.0" y="242.6" font-size="15" font-weight="bold" fill="#ffc857">14</text>
+    <text x="1059.0" y="286" font-size="15" fill="#ffc857">1.4</text>
+    <rect x="1094" y="243.2" width="38" height="18.8" rx="4" fill="#6ec6ff"/>
+    <text x="1113.0" y="235.2" font-size="15" font-weight="bold" fill="#b9add6">23</text>
+    <text x="1113.0" y="286" font-size="15" fill="#b9add6">1.6</text>
+    <rect x="1148" y="222.0" width="38" height="40.0" rx="4" fill="#6ec6ff"/>
+    <text x="1167.0" y="214.0" font-size="15" font-weight="bold" fill="#b9add6">49</text>
+    <text x="1167.0" y="286" font-size="15" fill="#b9add6">1.8</text>
+    <rect x="1202" y="222" width="38" height="40" rx="4" fill="none" stroke="#ff6b8b" stroke-width="2" stroke-dasharray="4 4"/>
+    <text x="1221.0" y="248" font-size="26" font-weight="bold" fill="#ff6b8b">×</text>
+    <text x="1221.0" y="286" font-size="15" fill="#b9add6">2.0</text>
+    <text x="692" y="286" font-size="17" font-style="italic" fill="#b9add6" font-family="Arial, Helvetica, sans-serif">ω</text>
+  </g>
+  <path d="M1059.0 228V166" stroke="#ffc857" stroke-width="2" stroke-dasharray="3 5"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="1059.0" y="132" font-size="26" font-weight="bold" fill="#ffc857">ω = 1.4</text>
+    <text x="1059.0" y="156" font-size="17" fill="#d4c9ee">14 итераций</text>
+  </g>
+  <g font-family="Menlo, Consolas, monospace" text-anchor="end" font-size="15" fill="#b9add6">
+    <text x="1256" y="52">SOR · ε = 10⁻⁴</text>
+    <text x="1256" y="74">q = −2.57 · d = 2</text>
+  </g>
+  <text x="716" y="327" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="#b9add6"><tspan fill="#ff6b8b" font-weight="bold">×</tspan> нет сходимости при ω = 2.0</text>
+</svg>
